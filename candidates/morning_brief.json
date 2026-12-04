@@ -1,368 +1,334 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "macro_bullets": [
-    "Gulf conflict is escalating as a projectile hit an LNG tanker in the Strait of Hormuz and Iran threatened regional energy infrastructure, lifting oil for a third straight day.",
-    "Markets are pricing a hawkish Fed, with rate hikes expected this month and early next year and JPMorgan flagging three hikes starting in December.",
-    "AI-spending nerves and a firmer dollar are weighing on semiconductors and megacap tech overnight.",
-    "Israeli coalition politics are in flux as Eisenkot sealed a pact with Bennett, inching toward a government without Netanyahu.",
-    "ADP showed private employers added 76,000 jobs in November, roughly in line with expectations."
+    "A report on OpenAI's revenue stalling near $50 billion is slamming the Nasdaq and dragging AI, chip and semiconductor-equipment names lower.",
+    "Weaker-than-expected US jobs data is easing higher-for-longer rate worries, lifting gold and pushing Treasury yields lower.",
+    "A looming government shutdown threatens holiday travel, though senators say a path to a deal remains.",
+    "Bitcoin is flirting with a break below $50,000 after what's being called its 'largest capitulation' ever.",
+    "Oil is falling on softer US employment and a build in crude inventories, even as Hormuz tensions linger."
   ],
-  "internals_narrative": "Defensive and hard-asset groups led, with Robotics & Hardware +4.0%, Pharma +1.6% and Utilities +1.3%, while Semiconductors -2.0% and Memory -2.1% lagged; USAR (+11.7%), HUM (+5.3%) and CVS (+4.0%) paced gainers as autos F (-6.9%) and GM (-4.4%) and chip names AMAT (-4.1%), KLAC (-3.7%) and NVDA (-3.0%) led decliners.",
+  "internals_narrative": "Memory (+9.2%) and Semiconductors (+3.2%) led the tape with SNDK (+12.3%), IBM (+8.7%), CSCO (+7.5%) and AMD (+7.1%) as top gainers, while Financials (-1.5%), Communication Services (-1.4%) and Energy (-1.1%) lagged. The biggest decliners were CRM (-4.9%), TTWO (-4.6%) and ABT (-3.7%).",
   "gainers": [
     {
-      "ticker": "USAR",
-      "industry": "Robotics & Hardware",
-      "pct_change": 0.11659813249898376,
-      "as_of": "2026-12-02"
+      "ticker": "SNDK",
+      "industry": "Memory",
+      "pct_change": 0.12268239246361179,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "HUM",
-      "industry": "Pharma",
-      "pct_change": 0.052527703188174124,
-      "as_of": "2026-12-02"
+      "ticker": "IBM",
+      "industry": "Technology",
+      "pct_change": 0.08711315382968055,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "CVS",
-      "industry": "Pharma",
-      "pct_change": 0.03950613516348378,
-      "as_of": "2026-12-02"
+      "ticker": "CSCO",
+      "industry": "Technology",
+      "pct_change": 0.07511824658707944,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "TMO",
-      "industry": "Pharma",
-      "pct_change": 0.03772745390919896,
-      "as_of": "2026-12-02"
+      "ticker": "AMD",
+      "industry": "Semiconductors",
+      "pct_change": 0.07139266559427915,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "CHTR",
-      "industry": "CommunicationServices",
-      "pct_change": 0.03704209736345865,
-      "as_of": "2026-12-02"
+      "ticker": "DRAM",
+      "industry": "Memory",
+      "pct_change": 0.06220211313868673,
+      "as_of": "2026-12-03"
     },
     {
       "ticker": "ACN",
       "industry": "Technology",
-      "pct_change": 0.034129793941337194,
-      "as_of": "2026-12-02"
+      "pct_change": 0.06061251631652831,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "AMGN",
-      "industry": "Pharma",
-      "pct_change": 0.03379548860693671,
-      "as_of": "2026-12-02"
+      "ticker": "LRCX",
+      "industry": "Technology",
+      "pct_change": 0.059414403067605814,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "PM",
-      "industry": "ConsumerStaples",
-      "pct_change": 0.032324454106098965,
-      "as_of": "2026-12-02"
+      "ticker": "MU",
+      "industry": "Technology",
+      "pct_change": 0.057803178907629205,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "IREN",
-      "industry": "Robotics & Hardware",
-      "pct_change": 0.03041828289183801,
-      "as_of": "2026-12-02"
+      "ticker": "KLAC",
+      "industry": "Technology",
+      "pct_change": 0.04987742404324469,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "WMB",
-      "industry": "Energy",
-      "pct_change": 0.026263464082926014,
-      "as_of": "2026-12-02"
+      "ticker": "MRVL",
+      "industry": "Semiconductors",
+      "pct_change": 0.04892151032273162,
+      "as_of": "2026-12-03"
     }
   ],
   "losers": [
     {
-      "ticker": "F",
+      "ticker": "CRM",
+      "industry": "Technology",
+      "pct_change": -0.049331966914039294,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "TTWO",
+      "industry": "CommunicationServices",
+      "pct_change": -0.04615255169900012,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "ABT",
+      "industry": "Pharma",
+      "pct_change": -0.03742459608009652,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "DVN",
+      "industry": "Energy",
+      "pct_change": -0.029937448678215017,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "META",
+      "industry": "Technology",
+      "pct_change": -0.029073152378524925,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "TMUS",
+      "industry": "CommunicationServices",
+      "pct_change": -0.02822252064445141,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "USB",
+      "industry": "Financials",
+      "pct_change": -0.026500307869343875,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "NOW",
+      "industry": "Technology",
+      "pct_change": -0.025433150735701848,
+      "as_of": "2026-12-03"
+    },
+    {
+      "ticker": "ORLY",
       "industry": "ConsumerDiscretionary",
-      "pct_change": -0.06899346175734933,
-      "as_of": "2026-12-02"
+      "pct_change": -0.023957921283469408,
+      "as_of": "2026-12-03"
     },
     {
-      "ticker": "GM",
-      "industry": "ConsumerDiscretionary",
-      "pct_change": -0.04391499667851351,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "AMAT",
-      "industry": "Technology",
-      "pct_change": -0.04146888144897565,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "NUE",
-      "industry": "Materials",
-      "pct_change": -0.037570122718517784,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "KLAC",
-      "industry": "Technology",
-      "pct_change": -0.037337854130138126,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "LRCX",
-      "industry": "Technology",
-      "pct_change": -0.03723222783782787,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "TXN",
-      "industry": "Semiconductors",
-      "pct_change": -0.03440675897113343,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "INTC",
-      "industry": "Semiconductors",
-      "pct_change": -0.03261913792234783,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "NVDA",
-      "industry": "Semiconductors",
-      "pct_change": -0.030047289370032093,
-      "as_of": "2026-12-02"
-    },
-    {
-      "ticker": "GOOGL",
-      "industry": "Technology",
-      "pct_change": -0.027835208339585638,
-      "as_of": "2026-12-02"
+      "ticker": "EOG",
+      "industry": "Energy",
+      "pct_change": -0.02392125024603331,
+      "as_of": "2026-12-03"
     }
   ],
   "industry_moves": [
     {
-      "industry": "Robotics & Hardware",
-      "pct_change": 0.040235382331626435
-    },
-    {
-      "industry": "Pharma",
-      "pct_change": 0.015915297455838237
-    },
-    {
-      "industry": "Utilities",
-      "pct_change": 0.013493700685441068
-    },
-    {
-      "industry": "ConsumerStaples",
-      "pct_change": 0.010807418956031056
-    },
-    {
-      "industry": "CommunicationServices",
-      "pct_change": 0.009149608390887276
-    },
-    {
-      "industry": "Energy",
-      "pct_change": 0.006597788708289
-    },
-    {
-      "industry": "RealEstate",
-      "pct_change": 0.006308808795756493
-    },
-    {
-      "industry": "Financials",
-      "pct_change": 0.005840871003146408
-    },
-    {
-      "industry": "Industrials",
-      "pct_change": 0.003429616469638762
-    },
-    {
-      "industry": "Materials",
-      "pct_change": 0.0007752299874153046
-    },
-    {
-      "industry": "Technology",
-      "pct_change": -0.00516652915711832
-    },
-    {
-      "industry": "ConsumerDiscretionary",
-      "pct_change": -0.006479828123576649
+      "industry": "Memory",
+      "pct_change": 0.09244225280114926
     },
     {
       "industry": "Semiconductors",
-      "pct_change": -0.019501832445771385
+      "pct_change": 0.0315045205184271
     },
     {
-      "industry": "Memory",
-      "pct_change": -0.021455269606480365
+      "industry": "Technology",
+      "pct_change": 0.012100967178409652
+    },
+    {
+      "industry": "Materials",
+      "pct_change": 0.011968221656786371
+    },
+    {
+      "industry": "Industrials",
+      "pct_change": 0.01077656498078261
+    },
+    {
+      "industry": "Robotics & Hardware",
+      "pct_change": 0.009175755037553412
+    },
+    {
+      "industry": "RealEstate",
+      "pct_change": 0.004953309448916587
+    },
+    {
+      "industry": "Utilities",
+      "pct_change": 0.0029148165168211134
+    },
+    {
+      "industry": "ConsumerStaples",
+      "pct_change": 0.0002514484105502109
+    },
+    {
+      "industry": "ConsumerDiscretionary",
+      "pct_change": -0.0011049372028094986
+    },
+    {
+      "industry": "Pharma",
+      "pct_change": -0.004534998830216448
+    },
+    {
+      "industry": "Energy",
+      "pct_change": -0.01127012527711673
+    },
+    {
+      "industry": "CommunicationServices",
+      "pct_change": -0.013914203630973166
+    },
+    {
+      "industry": "Financials",
+      "pct_change": -0.015444926703161338
     }
   ],
   "ticker_notes": {
-    "USAR": "USA Rare Earth jumped 11.7% as critical-minerals names rebounded and funding sharpened its focus.",
-    "HUM": "Humana soared ~5% after BofA said its 2028 outlook could rise ahead of an investor update.",
-    "CVS": "CVS Health took a step skeptics doubted, with implications for its dividend.",
-    "TMO": "Jim Cramer called Thermo Fisher a buy with a path to $1,000.",
-    "CHTR": "Charter closed its Cox and Liberty Broadband acquisition amid intensifying subscriber competition.",
-    "ACN": "Accenture Federal Services partnered with Reflection to deploy open-weight AI across US government agencies.",
-    "AMGN": "Amgen pointed to long-term growth from MariTide and expanded cancer-treatment use.",
-    "F": "Ford fell sharply as recall worries deepened and a Chinese-car ban vote loomed.",
-    "GM": "GM dropped alongside Ford ahead of a Chinese-car ban vote.",
-    "AMAT": "Applied Materials said it sees no AI-spending slowdown and expects revenue to rise over 40%.",
-    "NUE": "Nucor fell more than the broader market.",
-    "KLAC": "KLA raised its chip-equipment market outlook as advanced-packaging revenue surged.",
-    "LRCX": "Lam Research slid as Goldman reshuffled its chip ratings.",
-    "TXN": "Goldman upgraded Texas Instruments to Neutral and raised its target to $325.",
-    "CL": "Oil extended a three-day rally as Strait of Hormuz clashes intensified.",
-    "BKR": "Baker Hughes landed a major order to supply liquefaction compression for LNG Canada Phase 2.",
-    "BA": "FedEx ordered new Boeing freighters.",
-    "AEP": "Reports estimate data centers could pay $35\u2013$171 billion to fix the US grid, a tailwind for grid builders."
+    "SNDK": "Sandisk stock dropped then popped Friday amid the broader memory selloff.",
+    "IBM": "IBM's CEO warned companies have about two years to upgrade to post-quantum cryptography.",
+    "CSCO": "Cisco is drawing momentum attention after overtaking its 50-day moving average.",
+    "AMD": "AMD fell about 8% as the OpenAI revenue report hit its 6-gigawatt partner.",
+    "DRAM": "Daily ETF flows show outflows hitting the DRAM fund amid the memory selloff.",
+    "ACN": "Accenture jumped as it detailed a $480 million AI venture.",
+    "LRCX": "Lam Research dropped ~6-7% as chip-equipment names joined the AI selloff.",
+    "CRM": "A HubSpot CEO's comment that software becomes 'the arms and legs' for Claude is being framed as a test for Salesforce.",
+    "TTWO": "GTA 6's launch marked the biggest US physical game launch since 2023 in units and revenue.",
+    "ABT": "Investors are debating whether Abbott's stock decline is a bargain or a warning.",
+    "DVN": "Devon Energy is seen as still undervalued following the Coterra deal.",
+    "META": "Meta rose about 2% as Barclays backed an $880 price target on AI revenue.",
+    "TMUS": "Wells Fargo cut T-Mobile to Underweight, calling Starlink a 'negative catalyst.'",
+    "USB": "Morgan Stanley maintained Equal-Weight on U.S. Bancorp and raised its price target to $70.",
+    "AZO": "AutoZone is in focus ahead of its Q1 earnings report.",
+    "BA": "Boeing shares fell as 737 factory delays in Kansas threaten its production ramp-up.",
+    "APD": "Air Products appointed Ben Hussa as CFO effective January 1, 2027.",
+    "AMT": "American Tower named Kenneth Frank board chairperson and declared its quarterly distribution.",
+    "AEP": "AEP is highlighted as a top defensive utility following rate-relief bonds."
   },
   "articles": [
     {
       "ticker": null,
-      "headline": "Private companies added 76,000 jobs in November, close to expectations",
+      "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "datetime": "2026-12-02T13:23:36"
-    },
-    {
-      "ticker": "CL",
-      "headline": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=158160a3c2871d81225a1048bb40a6fac8d05783b5432d4df2d5ec3d626279f9",
-      "datetime": "2026-12-03T01:40:27"
-    },
-    {
-      "ticker": "AMAT",
-      "headline": "Applied Materials Sees No AI Spending Slowdown, Expects Revenue to Rise Over 40%",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3fd7d043937d582061b703752c9e0d05d6b4426f48206df0b7e067226dfbb42c",
-      "datetime": "2026-12-03T05:12:13"
-    },
-    {
-      "ticker": "HUM",
-      "headline": "Humana Soars 5% as BofA Says 2028 Outlook Could Rise Ahead of Investor Update",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9c3ecd2b5a2dde1810818c00fea046021a03a740a5c2a24c9a954542aea48c0b",
-      "datetime": "2026-12-03T02:12:35"
-    },
-    {
-      "ticker": "CHTR",
-      "headline": "Charter Communications (CHTR) Closes Cox and Liberty Broadband Acquisition Amid Subscriber Competition",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=51745a48106e3ce825600c3c847fa552f038b94926fe17a8372a176e51b411b7",
-      "datetime": "2026-12-02T15:26:19"
-    },
-    {
-      "ticker": "TXN",
-      "headline": "Goldman Sachs Upgrades Texas Instruments to Neutral, Raises Price Target to $325",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=99c7fd207c2a6f8f8adebf97080c7de59f226fe764e621a39f0f057287287e2c",
-      "datetime": "2026-12-03T09:21:57"
-    },
-    {
-      "ticker": "KLAC",
-      "headline": "KLA (KLAC) Raises Chip Equipment Market Outlook as Advanced Packaging Revenue Surges",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=24649cadcbedda937aa176fd3655a74ec1ab335cfe5f11829ccdd847c7b6ad72",
-      "datetime": "2026-11-30T20:46:21"
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "datetime": "2026-12-04T19:49:21"
     },
     {
       "ticker": "LRCX",
-      "headline": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+      "headline": "Broadcom Sinks 9% as Report Says OpenAI\u2019s Revenue Stalled at $50 Billion",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b9a9a7cbe9fea1bc9a4ef4f04ab3468a332089b3f1ce8dcd6bd058057ea54679",
-      "datetime": "2026-12-03T13:59:16"
+      "url": "https://finnhub.io/api/news?id=2f5c928a300c6bd46ae3fbf30c64330fb9974056e5b86a89526a85e1b4445ad5",
+      "datetime": "2026-12-04T15:39:53"
     },
     {
-      "ticker": "AMAT",
-      "headline": "South Korea\u2019s Chip Exports Jumped 265% in November. That\u2019s Bad News for Memory Bears on SK Hynix and Micron",
+      "ticker": "LRCX",
+      "headline": "Arm Sinks 9% as OpenAI\u2019s Revenue Stalls Near $50 Billion, Nearly 20% Below Target",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=08d6d001759371bfef9839a55e3cf2de59a7888efd997f6173242d4cd969f698",
-      "datetime": "2026-12-03T04:31:00"
+      "url": "https://finnhub.io/api/news?id=214b0bd5f559e4dd05c9b394bb7f5cc1f293d3e91fce3da28471183db5ed0635",
+      "datetime": "2026-12-04T17:13:41"
+    },
+    {
+      "ticker": "LRCX",
+      "headline": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=903c0c007ad9422c0509a1dfafd8575a0811b67e93490259f26d527e991c6fe0",
+      "datetime": "2026-12-04T15:08:54"
     },
     {
       "ticker": null,
-      "headline": "Eisenkot seals coalition pact with Naftali Bennet, inches closer to forming government in Israel without Netanyahu",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/israel-s-eisenkot-gets-opposition-deal-in-step-nearer-government",
-      "datetime": "2026-12-02T13:11:21"
-    },
-    {
-      "ticker": null,
-      "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
-      "datetime": "2026-12-02T12:00:01"
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "datetime": "2026-12-04T12:04:29"
     },
     {
-      "ticker": "F",
-      "headline": "Chinese Car Ban Vote Nears. Buy Ford Or GM?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f013d3aa4c33ac56d872230e4099fafd9b4d2803d391e79e1646fb6bb2999e05",
-      "datetime": "2026-12-03T12:38:01"
+      "ticker": null,
+      "headline": "Government shutdown threat could derail holiday travel",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "datetime": "2026-12-04T18:37:32"
     },
     {
-      "ticker": "BKR",
-      "headline": "Baker Hughes Lands Major Order for LNG Canada Phase 2 Expansion",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=146514dd616c95896264a1544138bbe6a27f8e10163ec2c10504b381604be68a",
-      "datetime": "2026-12-01T11:38:00"
+      "ticker": null,
+      "headline": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "datetime": "2026-12-04T12:01:29"
     },
     {
-      "ticker": "ACN",
-      "headline": "Accenture Federal Services Partners With Reflection to Deploy Open-Weight AI Across US Government Agencies",
+      "ticker": "TMUS",
+      "headline": "Wells Fargo Cuts T-Mobile Stock to Underweight, Calling Starlink a \u201cNegative Catalyst\u201d",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=41f0b36d39b4d620724b3ab9bc84c0d31c4bdcc00fc37d69c903b729559662cd",
-      "datetime": "2026-12-03T11:06:29"
+      "url": "https://finnhub.io/api/news?id=4dcaca6a87d0cff77f44de5bc205d0d62c7d0cf5f9415a5c57c72271d1e34bf2",
+      "datetime": "2026-12-04T14:13:30"
     },
     {
       "ticker": "BA",
-      "headline": "FedEx (FDX) Orders New Boeing Freighters, Is The Stock Still Cheap?",
+      "headline": "Boeing shares fall as manufacturing bottlenecks threaten 737 production ramp-up",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a3779fa1858fa9621b6df507b8d12ba66e98f42e1324e6f54f2bb8eef331b068",
-      "datetime": "2026-12-03T00:22:21"
+      "url": "https://finnhub.io/api/news?id=03a73460fd24e6d1bd715b697f5de025dd29aee2d9bcb3c18c44eadc09d1b919",
+      "datetime": "2026-12-04T17:17:20"
     },
     {
-      "ticker": "AMGN",
-      "headline": "Amgen Eyes Long-Term Growth With MariTide and Expanded Cancer Treatment Use",
+      "ticker": "TTWO",
+      "headline": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ec52805016da9b0a30b338265bb76ef0295fd3f92a7ecb6ebb3f95102d546769",
-      "datetime": "2026-12-03T13:12:32"
+      "url": "https://finnhub.io/api/news?id=d0fdb5bf4e6c4d3d6446e92d24a205fb387c9ae2c53a3bdc403e2bf3e8f502a7",
+      "datetime": "2026-12-02T18:05:16"
+    },
+    {
+      "ticker": "IBM",
+      "headline": "IBM CEO Says Companies Have 2 Years To Upgrade To Post-Quantum Cryptography",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ceede8e839883edcf21ffcd7311e3d8060355f2978b11050e4f39729f7f6a404",
+      "datetime": "2026-12-04T18:41:09"
+    },
+    {
+      "ticker": "USB",
+      "headline": "Morgan Stanley Maintains Equal-Weight on U.S. Bancorp, Raises Price Target to $70",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=19d1ed443ccae178c55d07fecb6bc58c7f9289be1bdb91297654a37a078ccb19",
+      "datetime": "2026-12-04T10:15:58"
     },
     {
       "ticker": null,
-      "headline": "Macy's posts sixth straight quarter of comparable sales growth",
+      "headline": "Where Jim Cramer stands on Nvidia after another brutal week",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-      "datetime": "2026-12-02T11:59:12"
-    },
-    {
-      "ticker": "CVS",
-      "headline": "CVS Health Just Did Something Its Skeptics Said It Couldn\u2019t. Here\u2019s What It Means for the Dividend.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0fae3a3fcc2e06a908b50d13139580ff9057341b00c042223fa4fed12584d90e",
-      "datetime": "2026-12-03T13:20:02"
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
+      "datetime": "2026-12-04T18:09:52"
     }
   ],
   "watchlist_articles": {
     "SPY": [
       {
         "ticker": "SPY",
-        "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+        "headline": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=141b3ddec75d24bd656a003a9b1f66d6591f6ba597fc58a39f3a39c3ab76f1f5",
-        "datetime": "2026-12-03T14:04:53"
+        "url": "https://finnhub.io/api/news?id=36d1a475eb8f994a9dab7dce3fe829f92188799d7b50be78dc692ef9f081d292",
+        "datetime": "2026-12-04T20:02:56"
       },
       {
         "ticker": "SPY",
-        "headline": "Realty Income Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $10,000 Has Grown in 10 Years",
+        "headline": "S&P 500 Crashes: How Long Until Your Savings Recover?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=fe1594b815d497c4c3c8594dc752e52ebff2268c292de209c0b6d2c5259bbd6e",
-        "datetime": "2026-12-03T13:05:10"
-      },
-      {
-        "ticker": "SPY",
-        "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Iran\u2019s Operation Economic Outcast\u2014 CRM, SNOW, MSTR in Focus (UPDATED)",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=995b9d9707a271280f533b73514bdd1d91ec347a66fbd063e05a15ebd2f6d459",
-        "datetime": "2026-12-03T09:37:45"
+        "url": "https://finnhub.io/api/news?id=3563c8d284de95822d261e044f4be5f2bdc72c5e40b7b7d921a741031b6cdc58",
+        "datetime": "2026-12-04T15:25:30"
       }
     ],
     "VGT": [
+      {
+        "ticker": "VGT",
+        "headline": "3 Funds With Software Exposure As Post Quantum Encryption Looms",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=040c4370a775afd4908cfb27126825a0672085230c8204dc89edb5c75eca0eeb",
+        "datetime": "2026-12-03T17:10:57"
+      },
       {
         "ticker": "VGT",
         "headline": "Nvidia Slides After Jensen Huang\u2019s Capitol Hill Testimony, Putting One of VGT\u2019s Biggest Holdings Under Pressure",
@@ -381,210 +347,217 @@
     "QQQ": [
       {
         "ticker": "QQQ",
-        "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Iran\u2019s Operation Economic Outcast\u2014 CRM, SNOW, MSTR in Focus (UPDATED)",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=995b9d9707a271280f533b73514bdd1d91ec347a66fbd063e05a15ebd2f6d459",
-        "datetime": "2026-12-03T09:37:45"
+        "headline": "Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=046cdb0bc414109592604f56f41b6bd1b70a10e751c5263b5e38a5ce33fce00c",
+        "datetime": "2026-12-04T11:52:47"
+      },
+      {
+        "ticker": "QQQ",
+        "headline": "VOO vs. QQQ: Which ETF Is the Better Buy After the AI Selloff?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=71516e57a4c1fa7c71feaf595c2c263c5e7fb835ae743d2ca6279597bf8ca216",
+        "datetime": "2026-12-04T11:35:02"
+      },
+      {
+        "ticker": "QQQ",
+        "headline": "QQQ's Quick Recoveries Hide One 16-Year Wait",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3a51ecab1041816c28673238d2c7b98c1232096c3030ef17b2f6505936fc0528",
+        "datetime": "2026-12-04T11:17:29"
       }
     ],
     "AAPL": [
       {
         "ticker": "AAPL",
-        "headline": "What Is Apple No Longer Telling You?",
+        "headline": "Could Meta Take On the iPhone? Its CTO Says He\u2019d Consider a Phone-Like Device",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=fad37da6bf8c72ab11979c11003dbfa002ce1dc22c96aa8dcf12f4a18e55c37c",
-        "datetime": "2026-12-03T13:27:41"
+        "url": "https://finnhub.io/api/news?id=00983a0210516b0dde0604424292d239b8a0832ba88e46e0a090f4c2a7383f23",
+        "datetime": "2026-12-04T19:22:06"
       },
       {
         "ticker": "AAPL",
-        "headline": "Apple\u2019s iPhone Duo closes in on Samsung\u2019s Fold8 in early sales",
+        "headline": "Three money managers who won't touch crypto, and one who will",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=c76533155b2d74dcdcfd291ca15f6bede46537df687c12dbebd7584a51d6a2bd",
-        "datetime": "2026-12-03T13:24:17"
+        "url": "https://finnhub.io/api/news?id=14be47eaf9669a5d0563112d86186eeff991cb9be524b030bc93b29501c1b00f",
+        "datetime": "2026-12-04T18:52:05"
       },
       {
         "ticker": "AAPL",
-        "headline": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
+        "headline": "Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624",
-        "datetime": "2026-12-03T13:10:50"
+        "url": "https://finnhub.io/api/news?id=e99bf12dabc085a1b405479faceebd445aafc469f3900efa76e4535682b6f9a4",
+        "datetime": "2026-12-04T18:46:03"
       }
     ],
     "MSFT": [
       {
         "ticker": "MSFT",
-        "headline": "Snowflake shares rise as revenue beat and AI demand offset earnings miss",
+        "headline": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=90cbcf64c7fc782194204af6fa78cdb39ab0788edd57cf3ea48a3465a6c73589",
-        "datetime": "2026-12-03T13:50:00"
+        "url": "https://finnhub.io/api/news?id=177cdf93701f0f82912cc08beaa2021217d53de398a39662f4b95ef6dc882f39",
+        "datetime": "2026-12-04T19:25:19"
       },
       {
         "ticker": "MSFT",
-        "headline": "Can Microsoft (MSFT) Be Undervalued If AI Spending Keeps Rising?",
+        "headline": "Three money managers who won't touch crypto, and one who will",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0764c4a35528e27828170e37db3555e51ad8da73954d5c88516aab00c8a87929",
-        "datetime": "2026-12-03T13:12:24"
+        "url": "https://finnhub.io/api/news?id=14be47eaf9669a5d0563112d86186eeff991cb9be524b030bc93b29501c1b00f",
+        "datetime": "2026-12-04T18:52:05"
       },
       {
         "ticker": "MSFT",
-        "headline": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
+        "headline": "Billionaire Paul Tudor Jones\u2019 Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridium Positions",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624",
-        "datetime": "2026-12-03T13:10:50"
+        "url": "https://finnhub.io/api/news?id=6bf1ed3e7dfa912bde42a09809dc52d972c4efb87b5863bbb3ecc8f14b46cbb8",
+        "datetime": "2026-12-04T18:37:01"
       }
     ],
     "NVDA": [
       {
         "ticker": "NVDA",
-        "headline": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+        "headline": "Nvidia's Delayed 10-Q Adds to Anxiety",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=4feb5c38aed492894b411d2b25f1ebd054c2d0fa69036b286b28d941474a33a7",
-        "datetime": "2026-12-03T13:52:31"
+        "url": "https://finnhub.io/api/news?id=c8d0d7d11a69545c6eb6bc99c2d3ed680ded5b5c5e9b3153033e6e103ca76b1c",
+        "datetime": "2026-12-04T19:45:09"
       },
       {
         "ticker": "NVDA",
-        "headline": "Update: US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing",
+        "headline": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=55613784c4527aae042b35a59f61c598cd0cc5a3c81bb86d9baa11f1e3fec4c8",
-        "datetime": "2026-12-03T13:50:08"
+        "url": "https://finnhub.io/api/news?id=e39c2f6232408c8b3d4214dbe68f4161b19dce00491e27c7d53bfd578ac9da58",
+        "datetime": "2026-12-04T19:42:02"
       },
       {
         "ticker": "NVDA",
-        "headline": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
+        "headline": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why.",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d196cacca6950efcff39f33ab5037061bca8bee0976170f810b46339be3562ab",
-        "datetime": "2026-12-03T13:47:16"
+        "url": "https://finnhub.io/api/news?id=5fd6eff214bc59e5b6cfb499c341272e34b141f1e33edec52d14d9f52598aa87",
+        "datetime": "2026-12-04T19:28:38"
       }
     ],
     "TSLA": [
       {
         "ticker": "TSLA",
-        "headline": "Surprise! The 2027 SUV of the Year Is Electric -- and It's Not a Tesla",
+        "headline": "Elon Musk hails Bitcoin, says its long-term future is good",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ce7d8940bc37ab0460c7fd9ef18ef08ab03e87e1e54b5f1e5a145057e126b640",
-        "datetime": "2026-12-03T13:46:02"
+        "url": "https://finnhub.io/api/news?id=dc91c2904cad8be94c5ec11ea86b0ee7feaee6710bdf65a540e2b2b16e901941",
+        "datetime": "2026-12-04T19:30:00"
       },
       {
         "ticker": "TSLA",
-        "headline": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
+        "headline": "Tesla\u2019s 3 Biggest Milestones of 2026",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=9d4367acb30f2a5518c97b42b205573c006e0258f4f2ce0b98e0f9ab12c679c9",
-        "datetime": "2026-12-03T13:39:14"
+        "url": "https://finnhub.io/api/news?id=758814770bdf32225f09177bc89f470d758b5629b1674791d67041e74ee9f316",
+        "datetime": "2026-12-04T19:14:37"
       },
       {
         "ticker": "TSLA",
-        "headline": "How Much Should One Number Worry Tesla Stock Holders?",
+        "headline": "Tesla Stocks Move Lower as One in Four Votes Opposes Chair Denholm",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d1faa609e83a61eb6ef179cb0eed1105f1f8ff68d9312b2ca7048e83f18f6349",
-        "datetime": "2026-12-03T13:34:55"
+        "url": "https://finnhub.io/api/news?id=c01ebcafc27be81a3732b2be68144697ddb0d2dc2c202a09f5de32f323a4d81e",
+        "datetime": "2026-12-04T18:50:59"
       }
     ],
     "AMZN": [
       {
         "ticker": "AMZN",
-        "headline": "Shots Fired: Jim Chanos Says Tesla\u2019s FSD Is \u201cStill at Level 2\u201d After 12 Years",
+        "headline": "Amazon prepares to launch drone delivery in Australia",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=3daec3da63fff565dc34ff966dcbd24fb15273a878b4c324d7c00d626e54591a",
-        "datetime": "2026-12-03T13:32:40"
+        "url": "https://finnhub.io/api/news?id=57f568241fe8da092593f22994864734585ca4a456e772dffd4147a4f26449f7",
+        "datetime": "2026-12-04T19:19:14"
       },
       {
         "ticker": "AMZN",
-        "headline": "AWS CEO: Meta\u2019s Muse Runs on \u201cTens of Millions of Graviton Cores.\u201d Amazon Wins Either Way",
+        "headline": "Amazon Stocks Move Lower as AWS Courts Korean Memory for Trainium4",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=eb663b9dabdb9aaf9a0615970fab2d8e67c448e34072d54a25573b74e6b8d99b",
-        "datetime": "2026-12-03T13:28:12"
+        "url": "https://finnhub.io/api/news?id=0e2416e5b6f95e72579d401b07729d1cd0366c122b299565ba23ea3d6a5534c7",
+        "datetime": "2026-12-04T19:06:46"
       },
       {
         "ticker": "AMZN",
-        "headline": "What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?",
+        "headline": "Three money managers who won't touch crypto, and one who will",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=7e18bf130ae4f89498cc271ffb22098b483da1531ae62b4d16137901a880d5e9",
-        "datetime": "2026-12-03T13:15:54"
+        "url": "https://finnhub.io/api/news?id=14be47eaf9669a5d0563112d86186eeff991cb9be524b030bc93b29501c1b00f",
+        "datetime": "2026-12-04T18:52:05"
       }
     ],
     "GOOGL": [
       {
         "ticker": "GOOGL",
-        "headline": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+        "headline": "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=17a76c0f39e55fbbaf58bca9bde90724a436327175a44647617e559911a5926b",
-        "datetime": "2026-12-03T13:43:20"
+        "url": "https://finnhub.io/api/news?id=131664ad0191b01caebcbc40e4d4bb50065cebf34b93557449cefd42b26326fb",
+        "datetime": "2026-12-04T19:05:46"
       },
       {
         "ticker": "GOOGL",
-        "headline": "Shots Fired: Jim Chanos Says Tesla\u2019s FSD Is \u201cStill at Level 2\u201d After 12 Years",
+        "headline": "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=3daec3da63fff565dc34ff966dcbd24fb15273a878b4c324d7c00d626e54591a",
-        "datetime": "2026-12-03T13:32:40"
+        "url": "https://finnhub.io/api/news?id=4adfd7b55e9bd3732ecd6adbfa3774b5cdbb07a1f87eae88f040588d941d22f2",
+        "datetime": "2026-12-04T17:48:50"
       },
       {
         "ticker": "GOOGL",
-        "headline": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
+        "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle\u2014Why Search Is Losing the Institutional Crowd",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624",
-        "datetime": "2026-12-03T13:10:50"
+        "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
+        "datetime": "2026-12-04T17:45:26"
       }
     ],
     "META": [
       {
         "ticker": "META",
-        "headline": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+        "headline": "Could Meta Take On the iPhone? Its CTO Says He\u2019d Consider a Phone-Like Device",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=17a76c0f39e55fbbaf58bca9bde90724a436327175a44647617e559911a5926b",
-        "datetime": "2026-12-03T13:43:20"
+        "url": "https://finnhub.io/api/news?id=00983a0210516b0dde0604424292d239b8a0832ba88e46e0a090f4c2a7383f23",
+        "datetime": "2026-12-04T19:22:06"
       },
       {
         "ticker": "META",
-        "headline": "AWS CEO: Meta\u2019s Muse Runs on \u201cTens of Millions of Graviton Cores.\u201d Amazon Wins Either Way",
+        "headline": "Is Meta Platforms (META) Reasonable After Its Multibillion AI Push?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=eb663b9dabdb9aaf9a0615970fab2d8e67c448e34072d54a25573b74e6b8d99b",
-        "datetime": "2026-12-03T13:28:12"
+        "url": "https://finnhub.io/api/news?id=46f21e43ebe45514dff689d4bc617e4e1fe665a81c2473dc92844b9cdbfbda5d",
+        "datetime": "2026-12-04T19:15:36"
+      },
+      {
+        "ticker": "META",
+        "headline": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=1634618d783ba0ac48a4a70b147098f201400f075859e409d1ad5448856c398a",
+        "datetime": "2026-12-04T19:09:25"
       }
     ],
     "MU": [
       {
         "ticker": "MU",
-        "headline": "Sell Micron\u2019s Rebound Near $780\u2014Here\u2019s Your Exit Plan Before Oversupply Fears Return",
+        "headline": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d1f9ede1f56378d80c027d009b56ed6161409ac34a1ba8ce3927340cf6ec9f9c",
-        "datetime": "2026-12-03T13:45:17"
+        "url": "https://finnhub.io/api/news?id=548f5d6b4a8197206b3c7e3cdeec03984cb9147ff97c34e9fac3f1a3fbe2bb09",
+        "datetime": "2026-12-04T19:04:31"
       },
       {
         "ticker": "MU",
-        "headline": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory \u201ca Strategic Asset\u201d",
+        "headline": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI\u2019s Revenue Send It Down 5%. Here\u2019s What\u2019s Left of His $493,000 Gain",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ec8b77445b4c7f3d95311bc4bdff12bf55ca64fad060321fbb9f74836ed5b1d6",
-        "datetime": "2026-12-03T13:35:47"
+        "url": "https://finnhub.io/api/news?id=f2c43d65999a19c840aa0f1f59c0152aa57f045734130ab97c5fc59cd3fad5bf",
+        "datetime": "2026-12-04T18:52:28"
       },
       {
         "ticker": "MU",
-        "headline": "Is the Memory Chip Boom Over? NAND Prices Just Cracked",
+        "headline": "Micron Looks Cheap. Here's What the Low P/E Misses.",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1eb5b3bf47612465b87ffa825116260a7f759983fe08a98bb99ccc34ee22115e",
-        "datetime": "2026-12-03T13:13:18"
+        "url": "https://finnhub.io/api/news?id=dd1f7da9369d009f683ff0ecb746f01d4075a39998ea7a69908fe6fd8593a9ba",
+        "datetime": "2026-12-04T18:28:27"
       }
     ],
     "SNDK": [
       {
         "ticker": "SNDK",
-        "headline": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory \u201ca Strategic Asset\u201d",
+        "headline": "Why Sandisk Stock Dropped -- Then Popped -- on Friday",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ec8b77445b4c7f3d95311bc4bdff12bf55ca64fad060321fbb9f74836ed5b1d6",
-        "datetime": "2026-12-03T13:35:47"
-      },
-      {
-        "ticker": "SNDK",
-        "headline": "Sandisk, Strategy Suffer Brutal November Stock Selloff",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ddf68201af3caec49805329a2f4e37c06c782ade111da8f5ad0f3dd5942bcbd8",
-        "datetime": "2026-12-03T13:16:15"
-      },
-      {
-        "ticker": "SNDK",
-        "headline": "Is the Memory Chip Boom Over? NAND Prices Just Cracked",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1eb5b3bf47612465b87ffa825116260a7f759983fe08a98bb99ccc34ee22115e",
-        "datetime": "2026-12-03T13:13:18"
+        "url": "https://finnhub.io/api/news?id=04e9c96f6e72fc6d8f9573534caa8ba54904761e1fe0b68006e7d94613a9919c",
+        "datetime": "2026-12-04T17:25:41"
       }
     ],
     "DRAM": [
@@ -622,27 +595,34 @@
     "IREN": [
       {
         "ticker": "IREN",
-        "headline": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% \u2014 Here\u2019s Why",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=36f084e086c926b5cad9a593bef526fbc44bab275a2a200aa1c563b5f0012c07",
-        "datetime": "2026-12-02T21:36:29"
+        "headline": "What's Going On With IREN Stock Friday?",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=bca9ced3838417a5f90c41f0cf5de720e796a3878ee73498b342c29de363f612",
+        "datetime": "2026-12-04T10:33:12"
       },
       {
         "ticker": "IREN",
-        "headline": "NBIS, CRWV, or IREN: The Neocloud Winner May Not Be the One Wall Street Expects",
+        "headline": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dylan Patel Says It \u201cStruck Gold\u201d",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=bf07b3223aad490e8e0e9195f4826458cf88d51068befb662a57aaca2782e734",
-        "datetime": "2026-12-02T18:37:35"
-      },
-      {
-        "ticker": "IREN",
-        "headline": "IREN stock gets a tough reality check from Wall Street",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1b5f96e6769d1e239e24c981ce99d93bf1e625a4f685d56de3181901e171e9b4",
-        "datetime": "2026-12-02T16:57:42"
+        "url": "https://finnhub.io/api/news?id=fbfcf67536687caae65ce7a615398274518f64d0820efed7a52af0a16b0ce035",
+        "datetime": "2026-12-03T22:54:44"
       }
     ],
     "OUST": [
+      {
+        "ticker": "OUST",
+        "headline": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cdf7d980a61b6363b31e94b250304a44a1a2625cb86c78e8bed4013b5e722ea5",
+        "datetime": "2026-12-04T01:13:12"
+      },
+      {
+        "ticker": "OUST",
+        "headline": "Why Is Ouster (OUST) Down 0.8% Since Last Earnings Report?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=fffb3bbf4d63f9b2c76646938bd3c973c4cddafb96a4ee76df4db299446d1cb1",
+        "datetime": "2026-12-03T15:30:17"
+      },
       {
         "ticker": "OUST",
         "headline": "Exyn Technologies Expands Commercial and Government Market Opportunities with Integration of Ouster's REV8 Native Color Lidar into Nexys Platform",
@@ -654,72 +634,79 @@
     "AMD": [
       {
         "ticker": "AMD",
-        "headline": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
+        "headline": "Why Advanced Micro Devices Stock Is Down Today",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d196cacca6950efcff39f33ab5037061bca8bee0976170f810b46339be3562ab",
-        "datetime": "2026-12-03T13:47:16"
+        "url": "https://finnhub.io/api/news?id=053a4ec902b1c28c1753e659b8f25d49feed417d0626d2d58da9617ce7ae5b51",
+        "datetime": "2026-12-04T18:35:02"
       },
       {
         "ticker": "AMD",
-        "headline": "How Much Would You Need to Invest in AMD to Generate $1,000 a Month?",
+        "headline": "Is AMD Stock a Buy Right Now?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=de8e37e9199591a89dfae5173e24223631bc48db00e8e056f4af825bca514e26",
-        "datetime": "2026-12-03T13:04:48"
+        "url": "https://finnhub.io/api/news?id=e692d1dfdca463446a9a6f8bf35e1d88fcb4023d83b2acda0805b74797943234",
+        "datetime": "2026-12-04T18:25:02"
+      },
+      {
+        "ticker": "AMD",
+        "headline": "AMD Stocks Fall 8.37% as OpenAI Revenue Report Hits Its 6-Gigawatt Partner",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a1ee2a085df4f23fb62dd3a67977d8c65b5ec00292d2526741e9107f2b8c1457",
+        "datetime": "2026-12-04T18:22:40"
       }
     ],
     "RKLB": [
       {
         "ticker": "RKLB",
-        "headline": "Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More?",
+        "headline": "Prediction: Here's Where I Think Rocket Lab Stock Will Trade When 2030 Ends",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=8b8e773f4a3ee3527d6c3c8dd128fdb5570bd3f21639b233f1244a44fe5d105f",
-        "datetime": "2026-12-03T09:50:35"
+        "url": "https://finnhub.io/api/news?id=751c0e77111b52b59e8d5c63f7a370eb1c524ec02f1196930ef52ef6c4569d5a",
+        "datetime": "2026-12-04T15:43:02"
       },
       {
         "ticker": "RKLB",
-        "headline": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
+        "headline": "Rocket Lab (RKLB) Stock Could Be 34% Undervalued Despite Fresh Launch Deal News",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac",
-        "datetime": "2026-12-02T22:50:02"
+        "url": "https://finnhub.io/api/news?id=ce70a1854e5f243bdf4e715c042ab9f7266146206c79244de74c0251fb996814",
+        "datetime": "2026-12-04T14:18:15"
       }
     ],
     "PLTR": [
       {
         "ticker": "PLTR",
-        "headline": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+        "headline": "Insider Alert: Palantir CTO Dumps $20 Million in Stock",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=970c15abe843d18678937c59c826a946cdcc2cb64d15eb092401d526fc875183",
-        "datetime": "2026-12-03T13:00:41"
+        "url": "https://finnhub.io/api/news?id=16f4bd0e608d57d52de7896817ce16ec6acca077a336d3d31e70136ea09d652b",
+        "datetime": "2026-12-04T19:00:59"
       },
       {
         "ticker": "PLTR",
-        "headline": "Palantir Soars 12% in a Week on a $300 Million Poland Deal. Stifel Calls It a \u201cClear Sovereign AI Beneficiary\u201d",
+        "headline": "Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=3419a0190665daf3a7ac22537eca97b0c274ed7359b6be8168d82588756b4333",
-        "datetime": "2026-12-03T09:52:13"
+        "url": "https://finnhub.io/api/news?id=527f04698a7bda529f8da33c3a106e1c03b8ebfb6b6cbe1aded050e32937a5e6",
+        "datetime": "2026-12-04T13:30:02"
       },
       {
         "ticker": "PLTR",
-        "headline": "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+        "headline": "Management Raised The Bar For Palantir Stock; Does The Chart Agree?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=a00462b653c8ef20d3cd1c015e8df35efbce6e483513d0f8ef0642be94b95c5e",
-        "datetime": "2026-12-03T08:01:13"
+        "url": "https://finnhub.io/api/news?id=23069cbcb6703cd0480fe2227deb5b9f023e1e57cbbcc9ee14ab6fea53c24491",
+        "datetime": "2026-12-04T13:21:45"
       }
     ],
     "MRVL": [
       {
         "ticker": "MRVL",
-        "headline": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again\u2014Why Hedge Funds Favor Broadcom\u2019s Scale",
+        "headline": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6976a0c56f59a54eefa1195a374138c1abd0115b3a13f40f056d4046d35fa93c",
-        "datetime": "2026-12-03T13:45:46"
+        "url": "https://finnhub.io/api/news?id=e164e542dd002b7b5d14050660837552165b9802c506b23de4a3fd18b60dc235",
+        "datetime": "2026-12-04T18:28:09"
       },
       {
         "ticker": "MRVL",
-        "headline": "Marvell Stock Has Halved. Too Early To Buy?",
+        "headline": "Marvell Turned $1,000 Into $11,516 in 10 Years, Even After Falling 49% Since June",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5320080ef4a5dd6eee7f571b0ac92974ea3925fb7cd2428111d0584b4e60dfdd",
-        "datetime": "2026-12-03T12:35:52"
+        "url": "https://finnhub.io/api/news?id=ba2acbbed568372d283ebab4cf9503129b481208554790048b57dfeab456dd49",
+        "datetime": "2026-12-04T17:17:08"
       }
     ]
   }
